@@ -1,0 +1,12 @@
+[project]
+name = "vs"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dotenv>=0.9.9",
+    "pynapple>=0.11.4",
+    "pynaviz>=0.2.0",
+    "scipy>=1.18.1",
+]
